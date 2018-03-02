@@ -1,5 +1,9 @@
 ## 機械学習系の記事をメモ
 
+### 欠損値の処理
+
+*[実例を交えて処理方法でどのようにオッズ比が変化するかを検証](https://academic.oup.com/aje/article-abstract/187/3/568/4642951?redirectedFrom=fulltext)
+
 ### 評価指標
 
 #### キャリブレーション
